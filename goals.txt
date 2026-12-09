@@ -1,0 +1,4 @@
+1200
+SimpleGoal|Read the Book of Mormon|Read scrptures every day|100|True
+EternalGoal|Pray Daily|Pray every morning|50
+ChecklistGoal|Attend the Temple|Attend the Temple regulary|100|5|500|5
