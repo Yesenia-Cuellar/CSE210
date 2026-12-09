@@ -2,7 +2,7 @@
 using System;
 using System.Globalization;
 
-public abstract class Activity
+public class Activity
 {
     private DateTime _date;
     private int _length;
@@ -18,18 +18,22 @@ public abstract class Activity
         return _length;
     }
 
-    protected DateTime GetDate()
+    public virtual double GetDistance()
     {
-        return _date;
+        return 0;
     }
 
-    public abstract double GetDistance();
+    public virtual double GetSpeed()
+    {
+        return 0;
+    }
 
-    public abstract double GetSpeed();
+    public virtual double GetPace()
+    {
+        return 0;
+    }
 
-    public abstract double GetPace();
-
-    public virtual string GetSummary()
+    public string GetSummary()
     {
         return $"{_date.ToString("dd MMM yyyy", CultureInfo.InvariantCulture)} " +
                $"{GetType().Name} ({_length} min): " +
